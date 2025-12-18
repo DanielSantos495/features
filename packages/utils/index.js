@@ -1,3 +1,3 @@
-const dataToggle = require('./dataToggle');
+const { dataToggle, dataToggleTrigger } = require('./dataToggle');
 
-module.exports = { dataToggle };
+module.exports = { dataToggle, dataToggleTrigger };
