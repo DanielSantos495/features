@@ -1,8 +1,4 @@
-/**
- * Ejemplo mínimo exportado para paquete npm
- */
-function greet(name = 'mundo') {
-  return `¡Hola, ${name}!`;
-}
+const { greet } = require("./packages/utils");
+
 
 module.exports = { greet };

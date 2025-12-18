@@ -1,5 +1,5 @@
 {
-  "name": "my-npm-package",
+  "name": "features",
   "version": "0.1.0",
   "workspaces": [
     "packages/*"
@@ -8,8 +8,7 @@
   "main": "index.js",
   "files": ["index.js"],
   "scripts": {
-    "test": "node test.js",
-    "prepublishOnly": "npm test"
+    "test": "echo \"Error: no test specified. --- FRUN FROM PARENT FILE\" && exit 1"
   },
   "keywords": [],
   "author": "",

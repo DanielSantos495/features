@@ -1,0 +1,12 @@
+{
+  "name": "utils",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "Daniel Santos",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified. --- FRUN FROM Utils\" && exit 1"
+  }
+}
